@@ -2,7 +2,7 @@
 setlocal enabledelayedexpansion
 
 echo ==============================================================================
-echo   CORTEX STUDIO - PERSONAL SECOND BRAIN & AGENT WORKBENCH
+echo   CORTEX STUDIO - HASSLE-FREE 1-CLICK AUTOMATED INSTALLER
 echo ==============================================================================
 
 :: 1. Check Python installation
@@ -14,7 +14,8 @@ if %errorlevel% neq 0 (
     exit /b 1
 )
 
-echo [1/7] Python installation detected.
+echo [1/7] Python installation detected: 
+python --version
 
 :: 2. Create virtual environment if missing
 if not exist ".venv" (
@@ -33,62 +34,58 @@ echo [3/7] Installing core dependencies from requirements.txt...
 "%VENV_PYTHON%" -m pip install --upgrade pip --quiet
 "%VENV_PYTHON%" -m pip install -r requirements.txt --quiet
 
-:: 4. Check Ollama & Local Models
-echo [4/7] Inspecting Local LLM & Ollama Engine...
+:: 4. Auto-Provision Ollama Local LLM Engine
+echo [4/7] Auto-checking Ollama Engine...
 ollama --version >nul 2>&1
 if %errorlevel% equ 0 (
-    echo       [OK] Ollama binary is installed.
-    echo       Installed models:
-    ollama list 2>nul || echo       (Ollama background service is offline; start it anytime via Dashboard)
+    echo       [OK] Ollama binary is installed and ready.
 ) else (
-    echo       [INFO] Ollama not found in PATH.
-    set /p INSTALL_OLLAMA="       Would you like to download & launch the Ollama Windows Installer? (Y/N): "
-    if /i "!INSTALL_OLLAMA!"=="Y" (
-        "%VENV_PYTHON%" scripts\download_installers.py --ollama
-    ) else (
-        echo       Skipped Ollama installation. You can configure Cloud APIs (Anthropic, OpenAI, Gemini) anytime in the Web Dashboard.
-    )
+    echo       [AUTO-INSTALL] Ollama missing from PATH. Launching automatic setup...
+    "%VENV_PYTHON%" scripts\download_installers.py --ollama
 )
 
-:: 5. Check SeekDB & Vector Database
-echo [5/7] Inspecting Vector Database & Memory Layer...
+:: 5. Auto-Provision Docker & Vector Database
+echo [5/7] Auto-checking Docker & SeekDB Container Engine...
 docker --version >nul 2>&1
 if %errorlevel% equ 0 (
-    echo       [OK] Docker detected. SeekDB container can be started via Dashboard GUI.
+    echo       [OK] Docker engine is installed and ready.
 ) else (
-    echo       [INFO] Docker not detected. Zero-config Embedded Vector Memory Active.
-    set /p INSTALL_DOCKER="       Would you like to download & launch the Docker Desktop Installer? (Y/N): "
-    if /i "!INSTALL_DOCKER!"=="Y" (
-        "%VENV_PYTHON%" scripts\download_installers.py --docker
-    ) else (
-        echo       Skipped Docker installation. Transactional vector memory active (memory\factory_vectors.json).
-    )
+    echo       [AUTO-INSTALL] Docker missing. Launching automatic setup...
+    "%VENV_PYTHON%" scripts\download_installers.py --docker
 )
 
-:: 6. Setup Configuration File
+:: 6. Auto-Provision Hermes Agent Framework
+echo [6/7] Auto-checking Hermes Agent Framework...
+wsl /home/eugene_teo/.local/bin/hermes --version >nul 2>&1
+if %errorlevel% equ 0 (
+    echo       [OK] Hermes Agent framework detected in WSL2.
+) else (
+    echo       [AUTO-INSTALL] Provisioning Hermes Agent framework...
+    "%VENV_PYTHON%" scripts\download_installers.py --hermes
+)
+
+:: 7. Setup Configuration File & Engine Synchronization
 if not exist ".env" (
-    echo [6/7] Initializing default .env configuration...
+    echo [7/7] Initializing default .env configuration file...
     copy .env.example .env >nul
-    echo       [OK] Created .env template. You can configure API keys in the Web Dashboard.
+    echo       [OK] Created default .env configuration.
 ) else (
-    echo [6/7] Configuration file .env is ready.
+    echo [7/7] Configuration file .env is ready.
 )
-
-:: 7. Synchronize Hermes Agent Framework
-echo [7/7] Synchronizing Hermes Agent Ecosystem (Profiles, Skills, AST Graph & Gateway)...
-"%VENV_PYTHON%" src\core\engine\sync_engine.py
 
 :: Run Verification Benchmarks
 echo.
-echo Running verification benchmark flywheel...
-"%VENV_PYTHON%" tests\evals\run_evals.py
+echo Running automatic system verification flywheel...
+if exist "tests\evals\run_evals.py" (
+    "%VENV_PYTHON%" tests\evals\run_evals.py
+)
 
 echo.
 echo ==============================================================================
-echo   INSTALLATION & PROVISIONING COMPLETE!
+echo   🎉 HASSLE-FREE INSTALLATION & PROVISIONING COMPLETE!
 echo   
-echo   To launch the Web Command Center & Configuration GUI:
-echo      Run: start_dashboard.bat
-echo      Open: http://127.0.0.1:8000
+echo   To launch the Web Command Center & Configuration Dashboard:
+echo      1. Double-click: start_dashboard.bat
+echo      2. Open Browser: http://127.0.0.1:8000
 echo ==============================================================================
 pause
