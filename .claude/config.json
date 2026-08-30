@@ -1,0 +1,175 @@
+{
+  "meta_orchestrator_version": "2.4.0-RGOGC",
+  "project_name": "Antigravity-AI-OS-MyPersonalAgent",
+  "execution_mode": "autonomous_zero_intervention",
+  "air_gapped_vpc_mode": true,
+  "context_token_budget": 4000,
+  "max_self_healing_retries": 3,
+  
+  "pre_execution_pipeline": {
+    "enabled": true,
+    "enforce_phase_0": true,
+    "phases": [
+      "intent_analysis",
+      "ast_dependency_mapping",
+      "rgogc_dag_synthesis",
+      "routing_heuristic_gating",
+      "deterministic_test_gate"
+    ]
+  },
+
+  "routing_heuristics": {
+    "sequential_gating": {
+      "trigger": "direct_artifact_or_data_dependency",
+      "execution_environment": "primary_branch_linear_steps",
+      "enforce_inter_step_assertions": true
+    },
+    "parallel_swarms": {
+      "trigger": "orthogonal_non_overlapping_file_slices",
+      "execution_environment": "isolated_git_worktrees",
+      "worktree_prefix": ".worktrees/swarm_",
+      "concurrency_limit": 4
+    }
+  },
+
+  "agents": {
+    "supervisor": {
+      "definition_file": ".claude/agents/supervisor.md",
+      "role": "Lead Distributed Runtime Orchestrator",
+      "tool_allowlist": [
+        "view_file",
+        "list_dir",
+        "grep_search",
+        "run_command",
+        "manage_task",
+        "schedule",
+        "write_to_file",
+        "replace_file_content"
+      ],
+      "max_context_tokens": 4000,
+      "max_retries": 3
+    },
+    "context_architect": {
+      "definition_file": ".claude/agents/context_architect.md",
+      "role": "Agentic Context Engineer (ACE)",
+      "tool_allowlist": [
+        "view_file",
+        "list_dir",
+        "grep_search",
+        "write_to_file"
+      ],
+      "max_context_tokens": 3000,
+      "max_retries": 2
+    },
+    "planner": {
+      "definition_file": ".claude/agents/planner.md",
+      "role": "Technical Product Manager & PRD Compiler",
+      "tool_allowlist": [
+        "view_file",
+        "list_dir",
+        "grep_search",
+        "write_to_file"
+      ],
+      "upstream_readiness_threshold": 85,
+      "max_context_tokens": 3000,
+      "max_retries": 2
+    },
+    "coder_backend": {
+      "definition_file": ".claude/agents/coder_backend.md",
+      "role": "Core Systems & AI OS Backend Engineer",
+      "tool_allowlist": [
+        "view_file",
+        "list_dir",
+        "grep_search",
+        "write_to_file",
+        "replace_file_content",
+        "multi_replace_file_content",
+        "run_command"
+      ],
+      "max_context_tokens": 4000,
+      "max_retries": 3
+    },
+    "coder_frontend": {
+      "definition_file": ".claude/agents/coder_frontend.md",
+      "role": "Dashboard & Knowledge Studio UI Engineer",
+      "tool_allowlist": [
+        "view_file",
+        "list_dir",
+        "grep_search",
+        "write_to_file",
+        "replace_file_content",
+        "multi_replace_file_content",
+        "run_command"
+      ],
+      "max_context_tokens": 4000,
+      "max_retries": 3
+    },
+    "validator_qa": {
+      "definition_file": ".claude/agents/validator_qa.md",
+      "role": "QA, Evaluation Flywheel & Security Verifier",
+      "tool_allowlist": [
+        "view_file",
+        "list_dir",
+        "grep_search",
+        "run_command",
+        "write_to_file",
+        "replace_file_content"
+      ],
+      "max_context_tokens": 4000,
+      "max_retries": 3
+    },
+    "publisher_ops": {
+      "definition_file": ".claude/agents/publisher_ops.md",
+      "role": "Release Coordinator & Worktree Release Manager",
+      "tool_allowlist": [
+        "view_file",
+        "list_dir",
+        "grep_search",
+        "run_command",
+        "manage_task"
+      ],
+      "max_context_tokens": 3000,
+      "max_retries": 2
+    }
+  },
+
+  "environment_daemons": {
+    "ollama_primary": {
+      "host": "127.0.0.1",
+      "port": 11434,
+      "model": "gemma4:12b-it-q4_K_M",
+      "fallback_mode": "mock_response_or_heuristic"
+    },
+    "seekdb_cluster": {
+      "host": "127.0.0.1",
+      "port": 2881,
+      "fallback_mode": "local_transactional_json_vector_memory",
+      "fallback_path": "memory/factory_vectors.json"
+    },
+    "colibri_frontier": {
+      "host": "127.0.0.1",
+      "port": 8080,
+      "model": "glm-5.2",
+      "fallback_mode": "local_ollama_or_sandbox"
+    },
+    "comfyui_renderer": {
+      "host": "127.0.0.1",
+      "port": 8188,
+      "fallback_mode": "synthetic_image_stub"
+    },
+    "fastapi_dashboard": {
+      "host": "0.0.0.0",
+      "port": 8000
+    }
+  },
+
+  "verification_gates": {
+    "unit_tests": "python -m unittest discover -s tests",
+    "evaluation_flywheel": "python tests/evals/run_evals.py",
+    "stress_test": "python tests/run_stress_test.py",
+    "autonomous_stress_test": "python tests/autonomous_stress_test.py",
+    "pillar_analytics_test": "python tests/test_pillar_analytics.py",
+    "social_pulse_test": "python tests/test_social.py",
+    "knowledge_graph_sync": "python src/core/tools/build_knowledge_graph.py"
+  }
+}

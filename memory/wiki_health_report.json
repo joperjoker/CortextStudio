@@ -1,0 +1,198 @@
+{
+    "timestamp": "2026-08-29T01:31:30.308818+00:00",
+    "health_score": 50,
+    "total_pages": 71,
+    "total_links": 162,
+    "category_counts": {
+        "concepts": 26,
+        "entities": 14,
+        "topics": 27,
+        "literature": 4
+    },
+    "dangling_links_count": 113,
+    "dangling_links": [
+        {
+            "source_file": "Dopamine_Architecture.md",
+            "target_link": "Reward Structures"
+        },
+        {
+            "source_file": "Dopamine_Architecture.md",
+            "target_link": "Neurotransmission Patterns"
+        },
+        {
+            "source_file": "Dopamine_Architecture.md",
+            "target_link": "Educational Psychology"
+        },
+        {
+            "source_file": "Dopamine_Architecture.md",
+            "target_link": "Instructional Design"
+        },
+        {
+            "source_file": "Dopamine_Architecture.md",
+            "target_link": "Student Participation"
+        },
+        {
+            "source_file": "Dopamine_Classroom_Motivation.md",
+            "target_link": "Dopamine"
+        },
+        {
+            "source_file": "Dopamine_Classroom_Motivation.md",
+            "target_link": "Classroom Motivation"
+        },
+        {
+            "source_file": "Dopamine_Classroom_Motivation.md",
+            "target_link": "Artificial Intelligence"
+        },
+        {
+            "source_file": "Joinery_Techniques.md",
+            "target_link": "Techniques"
+        },
+        {
+            "source_file": "Metacognition_Habits_Self_Study.md",
+            "target_link": "Metacognitive Monitoring"
+        },
+        {
+            "source_file": "Metacognition_Habits_Self_Study.md",
+            "target_link": "Metacognitive Regulation"
+        },
+        {
+            "source_file": "Metacognition_Habits_Self_Study.md",
+            "target_link": "Feynman Technique Integration"
+        },
+        {
+            "source_file": "Metacognition_Habits_Self_Study.md",
+            "target_link": "Self-Interrogation Protocols"
+        },
+        {
+            "source_file": "Metacognition_Habits_Self_Study.md",
+            "target_link": "Independent Learner Agency"
+        },
+        {
+            "source_file": "Natural_Oils.md",
+            "target_link": "Oils"
+        },
+        {
+            "source_file": "Open_Knowledge_Format.md",
+            "target_link": "Large Language Model"
+        },
+        {
+            "source_file": "Open_Knowledge_Format.md",
+            "target_link": "Application Programming Interface"
+        },
+        {
+            "source_file": "Open_Knowledge_Format.md",
+            "target_link": "Markdown"
+        },
+        {
+            "source_file": "Open_Knowledge_Format.md",
+            "target_link": "Yet Another Markup Language"
+        },
+        {
+            "source_file": "Open_Knowledge_Format.md",
+            "target_link": "Large Language Model"
+        }
+    ],
+    "orphan_pages_count": 48,
+    "orphan_pages": [
+        {
+            "filename": "Development_Swarm.md",
+            "category": "concepts",
+            "title": "Development Swarm"
+        },
+        {
+            "filename": "Dopamine_Architecture.md",
+            "category": "concepts",
+            "title": "Dopamine Architecture"
+        },
+        {
+            "filename": "Dopamine_Classroom_Motivation.md",
+            "category": "concepts",
+            "title": "Dopamine Classroom Motivation"
+        },
+        {
+            "filename": "Graphify.md",
+            "category": "concepts",
+            "title": "Graphify"
+        },
+        {
+            "filename": "GraphRAG.md",
+            "category": "concepts",
+            "title": "GraphRAG"
+        },
+        {
+            "filename": "Indoor-outdoor_transition.md",
+            "category": "concepts",
+            "title": "Indoor-outdoor transition"
+        },
+        {
+            "filename": "Joinery.md",
+            "category": "concepts",
+            "title": "Joinery"
+        },
+        {
+            "filename": "Joinery_Techniques.md",
+            "category": "concepts",
+            "title": "Joinery Techniques"
+        },
+        {
+            "filename": "Knowledge_Synthesiser.md",
+            "category": "concepts",
+            "title": "Knowledge Synthesiser"
+        },
+        {
+            "filename": "Metacognition_Habits_Self_Study.md",
+            "category": "concepts",
+            "title": "Metacognition Habits in Self-Study"
+        },
+        {
+            "filename": "Natural_Oils.md",
+            "category": "concepts",
+            "title": "Natural Oils"
+        },
+        {
+            "filename": "Operational_Swarms.md",
+            "category": "concepts",
+            "title": "Operational Swarms"
+        },
+        {
+            "filename": "Organic_Functionalism.md",
+            "category": "concepts",
+            "title": "Organic Functionalism"
+        },
+        {
+            "filename": "Primary_Structural_Material.md",
+            "category": "concepts",
+            "title": "Primary Structural Material"
+        },
+        {
+            "filename": "Production_Swarm.md",
+            "category": "concepts",
+            "title": "Production Swarm"
+        },
+        {
+            "filename": "Seamless_Indoor-Outdoor_Transition.md",
+            "category": "concepts",
+            "title": "Seamless Indoor-Outdoor Transition"
+        },
+        {
+            "filename": "Video_Random_Access_Memory_Orchestrator.md",
+            "category": "concepts",
+            "title": "Video Random Access Memory Orchestrator"
+        },
+        {
+            "filename": "Working_Memory_Limits.md",
+            "category": "concepts",
+            "title": "Working Memory Limits in Young Learners"
+        },
+        {
+            "filename": "Alpha_Centauri.md",
+            "category": "entities",
+            "title": "Alpha Centauri"
+        },
+        {
+            "filename": "Antigravity_Agent_Ecosystem.md",
+            "category": "entities",
+            "title": "Antigravity Agent Ecosystem"
+        }
+    ]
+}

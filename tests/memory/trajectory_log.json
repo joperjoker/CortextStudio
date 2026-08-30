@@ -1,0 +1,22 @@
+[
+  {
+    "action": "Run database migrations",
+    "tool": "run_command",
+    "stdout": "Traceback (most recent call last):\n  File \"migrate.py\", line 12\nConnectionRefusedError: [Errno 111] Connection refused"
+  },
+  {
+    "action": "Run database migrations",
+    "tool": "run_command",
+    "stdout": "Traceback (most recent call last):\n  File \"migrate.py\", line 12\nConnectionRefusedError: [Errno 111] Connection refused"
+  },
+  {
+    "action": "Run database migrations",
+    "tool": "run_command",
+    "stdout": "Traceback (most recent call last):\n  File \"migrate.py\", line 12\nConnectionRefusedError: [Errno 111] Connection refused"
+  },
+  {
+    "action": "Start database server and run migrations",
+    "tool": "run_command",
+    "stdout": "Database server started. Migrations completed cleanly: 12 migrations applied."
+  }
+]

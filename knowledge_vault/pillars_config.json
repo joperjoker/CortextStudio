@@ -1,0 +1,255 @@
+{
+  "active_preset": "DaddyLearns & Cognitive Pedagogy",
+  "pillars": [
+    {
+      "id": "pillar_01",
+      "name": "Cognitive load theory in visual learning interface design",
+      "category": "Cognitive Neuroscience",
+      "keywords": ["cognitive load", "visual", "interface", "working memory", "schema"]
+    },
+    {
+      "id": "pillar_02",
+      "name": "Spaced repetition algorithms in foundational education",
+      "category": "Modern Pedagogy",
+      "keywords": ["spaced repetition", "retention", "sm2", "leitner", "memory"]
+    },
+    {
+      "id": "pillar_03",
+      "name": "Dopamine reward loops in early childhood screen engagement",
+      "category": "Cognitive Neuroscience",
+      "keywords": ["dopamine", "reward", "screen time", "engagement", "habit"]
+    },
+    {
+      "id": "pillar_04",
+      "name": "Local Large Language Model fine tuning for educational tutoring",
+      "category": "AI Engineering",
+      "keywords": ["fine tuning", "local llm", "tutoring", "ollama", "lora"]
+    },
+    {
+      "id": "pillar_05",
+      "name": "Attention span degradation in the short form video era",
+      "category": "Cognitive Neuroscience",
+      "keywords": ["attention span", "short form", "video", "tiktok", "focus"]
+    },
+    {
+      "id": "pillar_06",
+      "name": "Scaffolding complex coding concepts for young learners",
+      "category": "Modern Pedagogy",
+      "keywords": ["scaffolding", "coding", "young learners", "pedagogy", "scratch"]
+    },
+    {
+      "id": "pillar_07",
+      "name": "Synthetic image generation prompt engineering for picture books",
+      "category": "AI Engineering",
+      "keywords": ["flux", "comfyui", "image generation", "prompt engineering", "illustration"]
+    },
+    {
+      "id": "pillar_08",
+      "name": "Bilingual language acquisition pathways in toddlers",
+      "category": "Cognitive Neuroscience",
+      "keywords": ["bilingual", "language acquisition", "toddler", "speech", "phonetics"]
+    },
+    {
+      "id": "pillar_09",
+      "name": "Sleep architecture impact on child memory consolidation",
+      "category": "Cognitive Neuroscience",
+      "keywords": ["sleep", "rem", "memory consolidation", "circadian", "child development"]
+    },
+    {
+      "id": "pillar_10",
+      "name": "Gamification psychology in primary school mathematics",
+      "category": "Modern Pedagogy",
+      "keywords": ["gamification", "mathematics", "reward", "motivation", "game design"]
+    },
+    {
+      "id": "pillar_11",
+      "name": "Preparing secondary school curriculums for machine learning",
+      "category": "AI Engineering",
+      "keywords": ["curriculum", "machine learning", "secondary", "data", "model"]
+    },
+    {
+      "id": "pillar_12",
+      "name": "Mindset shifts in parental guidance for high achievers",
+      "category": "Executive Function",
+      "keywords": ["mindset", "guidance", "growth", "high achiever", "resilience"]
+    },
+    {
+      "id": "pillar_13",
+      "name": "Retrieval practice methods for adult professional upskilling",
+      "category": "Modern Pedagogy",
+      "keywords": ["retrieval practice", "adult", "upskilling", "testing effect", "professional"]
+    },
+    {
+      "id": "pillar_14",
+      "name": "Understanding working memory limits in young learners",
+      "category": "Executive Function",
+      "keywords": ["working memory", "young learners", "limits", "short-term", "capacity"]
+    },
+    {
+      "id": "pillar_15",
+      "name": "Ethical artificial intelligence integration in university assessments",
+      "category": "AI Engineering",
+      "keywords": ["ethical", "assessment", "university", "integrity", "governance"]
+    },
+    {
+      "id": "pillar_16",
+      "name": "Neuroscience principles of attention in digital learning",
+      "category": "Cognitive Neuroscience",
+      "keywords": ["attention", "neuroscience", "digital learning", "focus", "sensory"]
+    },
+    {
+      "id": "pillar_17",
+      "name": "Emotional regulation techniques for childhood resilience",
+      "category": "Executive Function",
+      "keywords": ["emotional regulation", "resilience", "childhood", "coping", "calm"]
+    },
+    {
+      "id": "pillar_18",
+      "name": "Prompt engineering training for high school educators",
+      "category": "AI Engineering",
+      "keywords": ["prompt engineering", "educator", "training", "high school", "teachers"]
+    },
+    {
+      "id": "pillar_19",
+      "name": "Metacognition habits to foster independent self study",
+      "category": "Modern Pedagogy",
+      "keywords": ["metacognition", "self study", "habits", "independent", "reflection"]
+    },
+    {
+      "id": "pillar_20",
+      "name": "The neurobiology of playful learning in early development",
+      "category": "Cognitive Neuroscience",
+      "keywords": ["playful learning", "neurobiology", "early development", "play", "curiosity"]
+    }
+  ],
+  "presets": {
+    "AI Engineering & Tech Scout": [
+      {
+        "id": "p_ai_1",
+        "name": "Agentic Multi-Agent Orchestration & Workflow DAGs",
+        "category": "AI Systems",
+        "keywords": ["agent", "swarm", "dag", "orchestration", "tool use", "workflow"]
+      },
+      {
+        "id": "p_ai_2",
+        "name": "Hybrid Graph-RAG & Vector Retrieval Systems",
+        "category": "Knowledge Retrieval",
+        "keywords": ["rag", "graph rag", "vector", "embeddings", "rrf", "bm25", "seekdb"]
+      },
+      {
+        "id": "p_ai_3",
+        "name": "Local LLM Fine-Tuning & Quantization Architectures",
+        "category": "Model Engineering",
+        "keywords": ["quantization", "gguf", "lora", "fine tuning", "ollama", "llama.cpp"]
+      },
+      {
+        "id": "p_ai_4",
+        "name": "Automated Evaluation Flywheels & Synthetic Testing",
+        "category": "Quality & Verification",
+        "keywords": ["evals", "rag triad", "faithfulness", "synthetic harness", "benchmarking"]
+      },
+      {
+        "id": "p_ai_5",
+        "name": "FastMCP & Context Paging Frameworks",
+        "category": "Protocol & Tooling",
+        "keywords": ["mcp", "fastmcp", "context window", "paging", "tool server"]
+      }
+    ],
+    "Software Architecture & Systems Engineering": [
+      {
+        "id": "p_se_1",
+        "name": "Event-Driven Microservices & Message Queues",
+        "category": "Distributed Systems",
+        "keywords": ["event driven", "kafka", "rabbitmq", "pubsub", "microservices"]
+      },
+      {
+        "id": "p_se_2",
+        "name": "High-Throughput Columnar Databases & Analytics",
+        "category": "Database Engineering",
+        "keywords": ["clickhouse", "duckdb", "olap", "columnar", "indexing", "partitioning"]
+      },
+      {
+        "id": "p_se_3",
+        "name": "Git Worktree Isolation & Multi-Branch Concurrency",
+        "category": "DevOps & Infrastructure",
+        "keywords": ["worktree", "git", "isolation", "branching", "concurrency", "ci cd"]
+      },
+      {
+        "id": "p_se_4",
+        "name": "Zero-Trust Security & Quarantine Sanitization Gates",
+        "category": "Security Engineering",
+        "keywords": ["zero trust", "sanitization", "guardrails", "injection defense", "auth"]
+      },
+      {
+        "id": "p_se_5",
+        "name": "Observability, Distributed Tracing & OpenTelemetry",
+        "category": "Reliability Engineering",
+        "keywords": ["opentelemetry", "tracing", "metrics", "langfuse", "grafana", "logs"]
+      }
+    ],
+    "Business, Product & Startup Growth": [
+      {
+        "id": "p_biz_1",
+        "name": "Product-Led Growth & Viral Distribution Loops",
+        "category": "Growth Strategy",
+        "keywords": ["plg", "viral loops", "retention", "acquisition", "funnel", "growth"]
+      },
+      {
+        "id": "p_biz_2",
+        "name": "Automated Content Publishing & Multi-Channel Syndication",
+        "category": "Content Ops",
+        "keywords": ["substack", "newsletter", "social media", "instagram", "automation", "publishing"]
+      },
+      {
+        "id": "p_biz_3",
+        "name": "Unit Economics, Pricing Models & SaaS Metrics",
+        "category": "Financial Strategy",
+        "keywords": ["cac", "ltv", "mrr", "gross margin", "pricing", "saas metrics"]
+      },
+      {
+        "id": "p_biz_4",
+        "name": "Customer Discovery & Fast MVP Validation Cycles",
+        "category": "Product Discovery",
+        "keywords": ["customer discovery", "mvp", "lean startup", "interviews", "validation"]
+      },
+      {
+        "id": "p_biz_5",
+        "name": "AI Automation for High-Leverage Solopreneurs",
+        "category": "Operational Leverage",
+        "keywords": ["solopreneur", "automation", "ai leverage", "workflows", "productivity"]
+      }
+    ],
+    "DaddyLearns & Cognitive Pedagogy": [
+      {
+        "id": "pillar_01",
+        "name": "Cognitive load theory in visual learning interface design",
+        "category": "Cognitive Neuroscience",
+        "keywords": ["cognitive load", "visual", "interface", "working memory", "schema"]
+      },
+      {
+        "id": "pillar_02",
+        "name": "Spaced repetition algorithms in foundational education",
+        "category": "Modern Pedagogy",
+        "keywords": ["spaced repetition", "retention", "sm2", "leitner", "memory"]
+      },
+      {
+        "id": "pillar_03",
+        "name": "Dopamine reward loops in early childhood screen engagement",
+        "category": "Cognitive Neuroscience",
+        "keywords": ["dopamine", "reward", "screen time", "engagement", "habit"]
+      },
+      {
+        "id": "pillar_04",
+        "name": "Local Large Language Model fine tuning for educational tutoring",
+        "category": "AI Engineering",
+        "keywords": ["fine tuning", "local llm", "tutoring", "ollama", "lora"]
+      },
+      {
+        "id": "pillar_05",
+        "name": "Attention span degradation in the short form video era",
+        "category": "Cognitive Neuroscience",
+        "keywords": ["attention span", "short form", "video", "tiktok", "focus"]
+      }
+    ]
+  }
+}

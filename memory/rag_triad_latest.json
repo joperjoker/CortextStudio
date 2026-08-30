@@ -1,0 +1,91 @@
+{
+  "timestamp": 1788049530.961427,
+  "total_queries_tested": 8,
+  "avg_latency_ms": 13.28,
+  "avg_context_relevance": 53.5,
+  "avg_faithfulness": 91.2,
+  "avg_answer_relevance": 97.4,
+  "composite_triad_score": 80.7,
+  "detailed_results": [
+    {
+      "query": "dopamine architecture learner motivation in classrooms",
+      "latency_ms": 12.61,
+      "estimated_tokens": 2040,
+      "context_relevance": 80.0,
+      "faithfulness": 92.2,
+      "answer_relevance": 100.0,
+      "triad_score": 90.7,
+      "quotes_found": 9
+    },
+    {
+      "query": "neuroplasticity and adolescent memory retention mechanisms",
+      "latency_ms": 13.0,
+      "estimated_tokens": 1931,
+      "context_relevance": 50.0,
+      "faithfulness": 92.9,
+      "answer_relevance": 100.0,
+      "triad_score": 81.0,
+      "quotes_found": 9
+    },
+    {
+      "query": "spaced repetition algorithms for long term concept mastery",
+      "latency_ms": 12.81,
+      "estimated_tokens": 1701,
+      "context_relevance": 50.0,
+      "faithfulness": 92.2,
+      "answer_relevance": 100.0,
+      "triad_score": 80.7,
+      "quotes_found": 8
+    },
+    {
+      "query": "cognitive load theory and working memory limits",
+      "latency_ms": 12.68,
+      "estimated_tokens": 2044,
+      "context_relevance": 85.7,
+      "faithfulness": 95.6,
+      "answer_relevance": 100.0,
+      "triad_score": 93.8,
+      "quotes_found": 8
+    },
+    {
+      "query": "artificial intelligence tutors personalised socratic companion",
+      "latency_ms": 13.37,
+      "estimated_tokens": 2001,
+      "context_relevance": 33.3,
+      "faithfulness": 85.1,
+      "answer_relevance": 100.0,
+      "triad_score": 72.8,
+      "quotes_found": 10
+    },
+    {
+      "query": "executive dysfunction strategies for modern parents and task chunking",
+      "latency_ms": 13.48,
+      "estimated_tokens": 1687,
+      "context_relevance": 33.3,
+      "faithfulness": 98.0,
+      "answer_relevance": 100.0,
+      "triad_score": 77.1,
+      "quotes_found": 10
+    },
+    {
+      "query": "dual coding theory combining verbal and visual representations",
+      "latency_ms": 13.67,
+      "estimated_tokens": 1519,
+      "context_relevance": 12.5,
+      "faithfulness": 87.3,
+      "answer_relevance": 79.0,
+      "triad_score": 59.6,
+      "quotes_found": 10
+    },
+    {
+      "query": "metacognition habits to foster independent self study",
+      "latency_ms": 14.64,
+      "estimated_tokens": 1989,
+      "context_relevance": 83.3,
+      "faithfulness": 86.3,
+      "answer_relevance": 100.0,
+      "triad_score": 89.9,
+      "quotes_found": 9
+    }
+  ]
+}

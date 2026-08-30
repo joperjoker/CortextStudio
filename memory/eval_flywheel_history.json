@@ -1,0 +1,9 @@
+[
+  {
+    "timestamp": 1786269429.7127333,
+    "case_id": "auto_runt_4a4e15",
+    "failed_agent": "gateway_agent",
+    "error_summary": "Unexpected token formatting in incoming payload",
+    "category": "runtime_failure"
+  }
+]

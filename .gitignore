@@ -1,0 +1,188 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# Flutter/Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+/build/
+!/android/app/build.gradle
+!/android/app/build.gradle.kts
+!/.github/workflows/build.yml
+!/.github/ISSUE_TEMPLATE.md
+!/.github/CONTRIBUTING.md
+!/.github/PULL_REQUEST_TEMPLATE.md
+!/.github/FUNDING.yml
+!/.github/dependabot.yml
+!/.github/stale.yml
+!/assets/
+!/assets/README.md
+!/lib/services/game_launcher.dart
+!/CHANGELOG.md
+!/README.md
+!/pubspec.lock
+
+# Android Studio
+local.properties
+cd.out
+
+# Gradle files
+.gradle/
+!/gradle/wrapper/gradle-wrapper.jar
+!/gradlew
+!/gradlew.bat
+
+# CocoaPods
+/Pods/
+/Podfile.lock
+
+# Carthage
+/Carthage/Checkouts
+/Carthage/Build
+
+# fastlane
+/fastlane/report.xml
+/fastlane/Preview.html
+/fastlane/screenshots
+
+# Code coverage
+coverage/
+*.lcov
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Test coverage
+coverage/
+*.lcov
+
+# Xcode
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+*.xccheckout
+*.xcuserstate
+*.hmap
+*.ipa
+*.xcuserstate
+*.xcprofile
+*.xcuserstate
+
+# Build artifacts
+*.hprof
+*.apk
+*.aab
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE specific
+.vscode/
+*.code-workspace
+
+# Flutter specific
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache
+.pub
+
+# Android specific
+local.properties
+cd.out
+
+# iOS specific
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+*.xccheckout
+*.xcuserstate
+*.xcprofile
+*.xcuserstate
+
+# macOS specific
+.DS_Store
+
+# Windows specific
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Test coverage
+coverage/
+*.lcov
+
+# Xcode
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+*.xccheckout
+*.xcuserstate
+*.xcprofile
+*.xcuserstate
+
+# Build artifacts
+*.hprof
+*.apk
+*.aab
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE specific
+.vscode/
+*.code-workspace
