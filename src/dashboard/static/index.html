@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cortex Studio — Second Brain & Multi-Agent Workbench</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body class="dark-theme">
+    <div id="app-container">
+        <!-- Sidebar Navigation -->
+        <aside id="sidebar">
+            <div class="brand-logo">
+                <div class="logo-icon">🧠</div>
+                <div class="brand-text">
+                    <span class="brand-title">CORTEX STUDIO</span>
+                    <span class="brand-subtitle">SECOND BRAIN & WORKBENCH</span>
+                </div>
+            </div>
+
+            <nav class="nav-menu">
+                <a href="#overview" class="nav-item active" data-tab="overview">
+                    <span class="nav-icon">📊</span> Overview & Telemetry
+                </a>
+                <a href="#swarm" class="nav-item" data-tab="swarm">
+                    <span class="nav-icon">🤖</span> Swarm Agent Matrix
+                </a>
+                <a href="#brain" class="nav-item" data-tab="brain">
+                    <span class="nav-icon">📚</span> Second Brain Studio
+                </a>
+                <a href="#factory" class="nav-item" data-tab="factory">
+                    <span class="nav-icon">⚡</span> Dark Factory Queue
+                </a>
+                <a href="#evals" class="nav-item" data-tab="evals">
+                    <span class="nav-icon">🧪</span> Flywheel Evaluations
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <button id="btn-open-settings" class="btn btn-secondary w-full">
+                    ⚙️ Settings & API Keys
+                </button>
+            </div>
+        </aside>
+
+        <!-- Main Content Viewport -->
+        <main id="content-viewport">
+            <header id="top-bar">
+                <div class="top-bar-title">
+                    <h1 id="view-header-title">System Overview</h1>
+                    <p id="view-header-subtitle">Real-time telemetry, 20-Pillar radar, and subagent fleet status</p>
+                </div>
+                <div class="top-bar-actions">
+                    <span class="status-badge online"><span class="pulse-dot"></span> System Online</span>
+                </div>
+            </header>
+
+            <!-- Tab 1: Overview -->
+            <section id="tab-overview" class="tab-content active">
+                <div class="grid grid-3">
+                    <div class="card stat-card">
+                        <div class="card-label">Second Brain Wiki</div>
+                        <div class="stat-value">68 <span class="stat-unit">pages</span></div>
+                        <div class="stat-foot">AST Graph: 264 Nodes / 270 Edges</div>
+                    </div>
+                    <div class="card stat-card">
+                        <div class="card-label">Swarm Agent Fleet</div>
+                        <div class="stat-value">7 <span class="stat-unit">agents</span></div>
+                        <div class="stat-foot">Context Budget Clamped: 4,000 Tokens</div>
+                    </div>
+                    <div class="card stat-card">
+                        <div class="card-label">Evaluation Flywheel</div>
+                        <div class="stat-value">100% <span class="stat-unit">pass rate</span></div>
+                        <div class="stat-foot">31 / 31 Gold Test Cases Verified</div>
+                    </div>
+                </div>
+
+                <div class="card mt-6">
+                    <div class="card-header">
+                        <h3>⚡ Automated Provisioner & 1-Click Installers</h3>
+                    </div>
+                    <div class="card-body grid grid-3">
+                        <div class="installer-box">
+                            <h4>Ollama Local Engine</h4>
+                            <p>Download and run official Ollama setup executable for 100% offline local LLM inference.</p>
+                            <button class="btn btn-primary mt-4 btn-trigger-install" data-service="install_ollama">Install Ollama</button>
+                        </div>
+                        <div class="installer-box">
+                            <h4>Docker Desktop Engine</h4>
+                            <p>Download Docker Desktop installer for SeekDB vector container sandboxing.</p>
+                            <button class="btn btn-primary mt-4 btn-trigger-install" data-service="install_docker">Install Docker</button>
+                        </div>
+                        <div class="installer-box">
+                            <h4>Hermes Agent Framework</h4>
+                            <p>Provision Nous Research Hermes Agent reasoning framework in WSL2 / Linux.</p>
+                            <button class="btn btn-primary mt-4 btn-trigger-install" data-service="install_hermes">Provision Hermes</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Settings Modal -->
+    <div id="modal-settings" class="modal-overlay hidden">
+        <div class="modal-container">
+            <div class="modal-header">
+                <h2>⚙️ Cortex Studio Settings & Configuration</h2>
+                <button class="modal-close">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="settings-form">
+                    <div id="env-settings-fields"></div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary modal-close">Cancel</button>
+                        <button type="submit" class="btn btn-primary">Save Changes to .env</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/js/app.js"></script>
+</body>
+</html>
