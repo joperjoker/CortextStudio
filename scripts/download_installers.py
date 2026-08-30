@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """
 Prerequisite Installer Downloader for Cortex Studio
-Downloads official installer executables for Ollama and Docker Desktop
-into an 'installers/' directory and optionally executes them.
+Downloads and provisions official installer executables for:
+1. Ollama (Local LLM Engine)
+2. Docker Desktop (SeekDB & Container Sandbox)
+3. Hermes Agent (Nous Research Autonomous Reasoning Framework)
 """
 
 import sys
@@ -17,7 +19,6 @@ INSTALLERS_DIR = WORKSPACE_ROOT / "installers"
 
 OLLAMA_WIN_URL = "https://ollama.com/download/OllamaSetup.exe"
 DOCKER_WIN_URL = "https://desktop.docker.com/win/main/amd64/Docker%20Desktop%20Installer.exe"
-OLLAMA_LINUX_URL = "https://ollama.com/install.sh"
 
 
 def download_file(url: str, output_path: Path):
@@ -102,6 +103,35 @@ def install_docker(auto_run: bool = True):
         print("https://docs.docker.com/engine/install/")
 
 
+def install_hermes(auto_run: bool = True):
+    system = platform.system()
+    print("==============================================================================")
+    print("  HERMES AGENT FRAMEWORK - INSTALLER PROVISIONER")
+    print("==============================================================================")
+    
+    script_path = WORKSPACE_ROOT / "scripts" / "install_hermes_wsl.sh"
+    
+    if system == "Windows":
+        print("Provisioning Hermes Agent inside WSL2 environment...")
+        if auto_run:
+            try:
+                cmd = f"wsl bash \"{script_path.as_posix()}\""
+                res = subprocess.run(cmd, shell=True, capture_output=True, text=True)
+                print(res.stdout)
+                if res.returncode == 0:
+                    print("[OK] Hermes Agent successfully installed in WSL2.")
+                else:
+                    print(f"[INFO] WSL output: {res.stderr}")
+                    print("Alternatively, run in WSL: curl -fsSL https://raw.githubusercontent.com/NousResearch/hermes-agent/main/scripts/install.sh | bash")
+            except Exception as e:
+                print(f"[ERROR] Could not invoke WSL installer: {e}")
+    else:
+        print("Installing Hermes Agent framework...")
+        if auto_run:
+            cmd = "curl -fsSL https://raw.githubusercontent.com/NousResearch/hermes-agent/main/scripts/install.sh | bash"
+            subprocess.run(cmd, shell=True)
+
+
 if __name__ == "__main__":
     args = [a.lower() for a in sys.argv[1:]]
     run_now = "--no-run" not in args
@@ -110,10 +140,13 @@ if __name__ == "__main__":
         install_ollama(auto_run=run_now)
     elif "--docker" in args:
         install_docker(auto_run=run_now)
+    elif "--hermes" in args:
+        install_hermes(auto_run=run_now)
     elif "--all" in args:
         install_ollama(auto_run=run_now)
         install_docker(auto_run=run_now)
+        install_hermes(auto_run=run_now)
     else:
-        print("Usage: python scripts/download_installers.py [--ollama] [--docker] [--all] [--no-run]")
+        print("Usage: python scripts/download_installers.py [--ollama] [--docker] [--hermes] [--all] [--no-run]")
         print("\nDefaulting to downloading Ollama installer...")
         install_ollama(auto_run=run_now)
